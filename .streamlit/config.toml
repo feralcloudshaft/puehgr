@@ -1,0 +1,18 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[theme]
+base = "dark"
+primaryColor = "#E4141D"
+backgroundColor = "#0B0B0C"
+secondaryBackgroundColor = "#16161A"
+textColor = "#F2F2F2"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+maxUploadSize = 20
+enableXsrfProtection = true
+
+[client]
+toolbarMode = "minimal"
