@@ -1,6 +1,6 @@
 # 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
 [build-system]
-requires = ["hatchling>=1.24"]
+requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
